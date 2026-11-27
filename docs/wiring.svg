@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">D1 mini to PCM5102A to stereo line out</title>
+  <desc id="description">D8 GPIO15 connects to BCK, D4 GPIO2 to LRCK, and RX GPIO3 to DIN. Ground connects to ground. Use the DAC breakout's rated supply. The analog left, right, and ground outputs connect to the tip, ring, and sleeve of a 3.5 mm stereo jack.</desc>
+  <rect width="1000" height="490" rx="16" fill="#f2f6fa"/>
+  <g font-family="system-ui, sans-serif" fill="#152c42">
+    <text x="40" y="53" font-size="28" font-weight="700">Mantra Player wiring</text>
+    <text x="40" y="82" font-size="17">ESP8266 hardware I²S → PCM5102A → stereo AUX input</text>
+    <g fill="#fff" stroke="#afc2d4" stroke-width="2">
+      <rect x="40" y="120" width="250" height="255" rx="12"/>
+      <rect x="375" y="120" width="250" height="255" rx="12"/>
+      <rect x="710" y="120" width="250" height="255" rx="12"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="165" y="158" text-anchor="middle">LOLIN D1 mini</text>
+      <text x="500" y="158" text-anchor="middle">PCM5102A DAC</text>
+      <text x="835" y="158" text-anchor="middle">3.5 mm TRS jack</text>
+    </g>
+    <g font-size="18" dominant-baseline="middle">
+      <g text-anchor="end">
+        <text x="278" y="198">D8 · GPIO15</text>
+        <text x="278" y="234">D4 · GPIO2</text>
+        <text x="278" y="270">RX · GPIO3</text>
+        <text x="278" y="306">GND</text>
+        <text x="278" y="342">Rated supply voltage</text>
+        <text x="613" y="198">LOUT</text>
+        <text x="613" y="234">ROUT</text>
+        <text x="613" y="270">AGND</text>
+      </g>
+      <text x="387" y="198">BCK</text>
+      <text x="387" y="234">LRCK / WS</text>
+      <text x="387" y="270">DIN</text>
+      <text x="387" y="306">GND</text>
+      <text x="387" y="342">VIN / VCC</text>
+      <text x="722" y="198">Tip · left</text>
+      <text x="722" y="234">Ring · right</text>
+      <text x="722" y="270">Sleeve · ground</text>
+      <text x="835" y="328" text-anchor="middle" font-size="16">Line out to powered speakers</text>
+      <text x="835" y="351" text-anchor="middle" font-size="16">or an amplifier's AUX input</text>
+    </g>
+    <g stroke="#23578b" stroke-width="3">
+      <line x1="292" y1="198" x2="367" y2="198"/>
+      <line x1="292" y1="234" x2="367" y2="234"/>
+      <line x1="292" y1="270" x2="367" y2="270"/>
+      <line x1="292" y1="342" x2="367" y2="342"/>
+      <line x1="627" y1="198" x2="702" y2="198"/>
+      <line x1="627" y1="234" x2="702" y2="234"/>
+    </g>
+    <path d="M365 192 L374 198 L365 204 Z M365 228 L374 234 L365 240 Z
+             M365 264 L374 270 L365 276 Z M365 336 L374 342 L365 348 Z
+             M700 192 L709 198 L700 204 Z M700 228 L709 234 L700 240 Z"
+          fill="#23578b"/>
+    <g stroke="#465968" stroke-width="3" stroke-dasharray="6 4">
+      <line x1="292" y1="306" x2="373" y2="306"/>
+      <line x1="627" y1="270" x2="708" y2="270"/>
+    </g>
+    <g font-size="16">
+      <text x="40" y="416">Use the voltage marked on your DAC breakout. Connect SCK/MCLK to GND if required for three-wire I²S.</text>
+      <text x="40" y="444">GPIO15 must be low and GPIO2 high at reset. Keep their existing pull resistors.</text>
+    </g>
+  </g>
+</svg>
